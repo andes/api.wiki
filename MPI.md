@@ -21,7 +21,7 @@ Hay que cambiar `$fechaDesde` por el valor de referencia para calcular la edad.
 }
 ```
 
-Hay algunos casos donde la fecha de nacimiento del paciente esta en formato `String`
+Hay algunos casos donde la fecha de nacimiento del paciente esta en formato `String`.
 
 ```javascript
 {

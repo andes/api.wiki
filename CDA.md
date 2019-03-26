@@ -2,7 +2,7 @@
 
 #### Borrar todos los CDA de un paciente
 
-Se puede cambiar la condicón del primer `find` por la necesidad del usuario. 
+Se puede cambiar la condición del primer `find` por la necesidad del usuario. 
 
 ```javascript
 db.getCollection('CDAFiles.files').find({'metadata.paciente': ObjectId(ID)}).forEach(function(xml){ 

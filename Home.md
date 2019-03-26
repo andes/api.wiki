@@ -1,6 +1,6 @@
 ![ANDES](https://github.com/andes/andes.github.io/raw/master/images/logo.png)
 
-#### Listado de consultas de Mongo organizadas por modulo:
+#### Listado de consultas de Mongo organizadas por modulo
 
 - [MPI](https://github.com/andes/api/wiki/mpi)
 - [CITAS](https://github.com/andes/api/wiki/citas)

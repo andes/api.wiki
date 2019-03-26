@@ -1,6 +1,6 @@
 # Gestor de usuarios
 
-Buscar usuarios por permisos en un organización(opcional).
+Buscar usuarios por permisos en un organización (opcional).
 
 ```javascript
 const permiso = /permiso-a-buscar/;
