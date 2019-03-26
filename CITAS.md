@@ -6,8 +6,8 @@
 Este aggregate une previamente los turnos y sobreturnos para que sean considerados de forma igual. Cambia el tipo de turno a los sobreturnos para identificarlos.
 Rellenar los stages `$match` como sean necesarios.
 
-```
-const pipelineAsignados = [
+```javascript
+const pipeline = [
     { 
         $match: ...
     },

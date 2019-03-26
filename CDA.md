@@ -4,7 +4,7 @@
 
 Se puede cambiar la condicón del primer `find` por la necesidad del usuario. 
 
-```
+```javascript
 db.getCollection('CDAFiles.files').find({'metadata.paciente': ObjectId(ID)}).forEach(function(xml){ 
     db.getCollection('CDAFiles.files').find({'metadata.cdaId': xml._id.valueOf()}).forEach(function (PDF) {
         db.getCollection('CDAFiles.files').remove({_id:  PDF._id });
