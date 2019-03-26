@@ -2,7 +2,7 @@
 
 #### Listado de consultas de Mongo organizadas por modulo:
 
-- [MPI](#mpi)
-- [CITAS](#citas)
-- [CDA](#cda)
-- [Gestor usuarios](#permisos.md)
+- [MPI](mpi.md)
+- [CITAS](citas.md)
+- [CDA](cda.md)
+- [Gestor usuarios](permisos.md)
