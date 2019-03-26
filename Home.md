@@ -2,7 +2,7 @@
 
 #### Listado de consultas de Mongo organizadas por modulo:
 
-- [MPI](mpi.md)
-- [CITAS](citas.md)
-- [CDA](cda.md)
+- [MPI](https://github.com/andes/api/wiki/mpi)
+- [CITAS](https://github.com/andes/api/wiki/citas)
+- [CDA](https://github.com/andes/api/wiki/cda)
 - [Gestor usuarios](https://github.com/andes/api/wiki/permisos)
