@@ -4,5 +4,6 @@
 
 - [MPI](https://github.com/andes/api/wiki/mpi)
 - [CITAS](https://github.com/andes/api/wiki/citas)
+- [RUP](https://github.com/andes/api/wiki/rup)
 - [CDA](https://github.com/andes/api/wiki/cda)
 - [Gestor usuarios](https://github.com/andes/api/wiki/permisos)
