@@ -5,4 +5,4 @@
 - [MPI](mpi.md)
 - [CITAS](citas.md)
 - [CDA](cda.md)
-- [Gestor usuarios](permisos.md)
+- [Gestor usuarios](https://github.com/andes/api/wiki/permisos)
