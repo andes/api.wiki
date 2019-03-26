@@ -14,7 +14,7 @@ const pipeline = [
     },
     { 
         $unwind: '$organizaciones' 
-        },
+    },
     { 
         $match: {   
             'organizaciones.permisos': permiso, 
