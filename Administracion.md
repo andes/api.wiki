@@ -2,7 +2,7 @@
 
 #### Indices
 
-Consultar en Mongo si una creaciòn de indices sigue en proceso.
+Consultar en Mongo si una creación de indices sigue en proceso.
 
 REF: https://docs.mongodb.com/manual/reference/method/db.currentOp/#active-indexing-operations
 
