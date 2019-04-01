@@ -7,3 +7,4 @@
 - [RUP](https://github.com/andes/api/wiki/rup)
 - [CDA](https://github.com/andes/api/wiki/cda)
 - [Gestor usuarios](https://github.com/andes/api/wiki/permisos)
+- [Administracion Mongo](https://github.com/andes/api/wiki/administracion)
