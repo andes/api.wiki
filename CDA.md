@@ -14,3 +14,11 @@ db.getCollection('CDAFiles.files').find({'metadata.paciente': ObjectId(ID)}).for
     db.getCollection('CDAFiles.chunks').remove({files_id:  xml._id });
 });
 ```
+
+#### Consultar cantidad de CDAs de una prestación especifica
+#### laboratorios
+
+```javascript
+db.getCollection('CDAFiles.files').find({'metadata.prestacion.snomed.conceptId': /4241000179101/}).count()
+
+```
