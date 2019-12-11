@@ -55,3 +55,23 @@ db.getCollection('prestaciones').aggregate([
 ])
 ```
 
+#### Obtener la primer prestación registrada a un paciente con determinados conceptos
+
+```
+    db.getCollection('prestaciones').aggregate([{ $match: { 'estados.tipo': 'validada',
+        'ejecucion.registros.concepto.conceptId': { $in: [...] } } },
+        { $project: { nombre: '$paciente.nombre', apellido: '$paciente.apellido',
+            documento: '$paciente.documento',
+            conceptId: '$ejecucion.registros.concepto.conceptId',
+            term: '$ejecucion.registros.concepto.term',
+            fechaPrestacion: '$ejecucion.fecha'} },
+        { $sort: { fechaPrestacion: 1} },
+        { $group: {
+            _id: "$documento",
+            prestaciones: { $push: "$$ROOT" }
+        } },
+        { $replaceRoot: {
+            newRoot: { $arrayElemAt: ["$prestaciones", 0] }
+    }}
+    ])
+```
