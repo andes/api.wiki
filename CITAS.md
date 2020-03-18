@@ -38,7 +38,7 @@ const pipeline = [
 Listado de turnos virtuales disponibles
 
 ```javascript
-db.getCollection('agenda').aggregate([{ $match:
+const pipeline = [{ $match:
 {'bloques.restantesMobile': {$gt: 0},'estado': 'publicada', 'horaInicio': { $gte: ISODate("......")}}},
 {$unwind: '$bloques'},
 {$match: {'bloques.restantesMobile': {$gt: 0}}},
@@ -52,5 +52,5 @@ db.getCollection('agenda').aggregate([{ $match:
      }
 
 
-])
+];
 ```
