@@ -32,3 +32,25 @@ const pipeline = [
     },
 ];
 ```
+
+#### Turnos Virtuales
+
+Listado de turnos virtuales disponibles
+
+```javascript
+db.getCollection('agenda').aggregate([{ $match:
+{'bloques.restantesMobile': {$gt: 0},'estado': 'publicada', 'horaInicio': { $gte: ISODate("......")}}},
+{$unwind: '$bloques'},
+{$match: {'bloques.restantesMobile': {$gt: 0}}},
+{
+       $project:
+         {
+           prestacion: '$tipoPrestaciones.term', organizacion: '$organizacion.nombre', 
+               fecha: { '$dateToString': { 'format': '%d/%m/%Y', date: '$horaInicio' } },
+           totalTurnosMobile: "$bloques.restantesMobile" 
+         }
+     }
+
+
+])
+```
