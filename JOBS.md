@@ -59,7 +59,7 @@ Busca pacientes validados en MPI con errores de charset en nombre y/o apellido, 
 ## censoMensualJob
 **Periodicidad:** Todos los días a las 11:00 p.m.
 
-**Acción:** Actualiza censos de efectores.
+**Acción:** Actualiza o genera censos mensuales las unidades organizativas de cada efector. Dichos censos registran información de ingresos, egresos, pases y estadía de paciente en cada unidad organizativa.
 
 
 ## actualizarTurnosMobile
