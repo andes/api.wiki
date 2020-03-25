@@ -8,3 +8,4 @@
 - [CDA](https://github.com/andes/api/wiki/cda)
 - [Gestor usuarios](https://github.com/andes/api/wiki/permisos)
 - [Administracion Mongo](https://github.com/andes/api/wiki/administracion)
+- [JOBS](https://github.com/andes/api/wiki/jobs)
