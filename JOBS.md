@@ -16,7 +16,7 @@ Busca pacientes validados en MPI con errores de charset en nombre y/o apellido, 
 ## mpiCorrectorJob:
 **Periodicidad:** Cada 30'
 
-**Acción:** Corrige nombre y apellido de los pacientes reportados con errores durante el escaneo del código QR del dn.
+**Acción:** Corrige nombre y apellido de los pacientes reportados con errores durante el escaneo del código QR del dni. Dichos pacientes se buscan en la base de datos de [SISA](https://sisa.msal.gov.ar/sisa/) (sistema integrado de información sanitaria argentina). Si el paciente encuentra coincidencia con un paciente de SISA, se sobreescribe el nombre y apellido del primero con los datos del último.
 
 
 ## mpiUpdaterJob
@@ -47,7 +47,7 @@ Busca pacientes validados en MPI con errores de charset en nombre y/o apellido, 
 ## pecasConsolidadoJob
 **Periodicidad:** Todos los días a las 3:00 a.m.
 
-**Acción:** Actualiza la tabla pecas_consolidado de la BD Andes.
+**Acción:** Actualiza la tabla pecas_consolidado de PECAS (tablero de control de salud) con los registros de Pecas de la base de ANDES.
 
 
 ## verificaMatriculasGrado
@@ -71,5 +71,5 @@ Busca pacientes validados en MPI con errores de charset en nombre y/o apellido, 
 ## fueraDeAgendaJob
 **Periodicidad:** Todos los días, Cada hora entra 1:00 y 19:00hs.
 
-**Acción:** Actualiza la tabla fuera_de_agenda de la BD Andes.
+**Acción:** Busca prestaciones del día de ayer en la base de Andes, y actualiza los registros vinculados a dichas prestaciones en la tabla de 'fuera de agenda' de PECAS (tablero de control de salud).
 
