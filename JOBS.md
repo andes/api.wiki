@@ -4,7 +4,7 @@
 **Periodicidad:** Cada hora, 20' 30'' (deshabilitado)
 
 **Acción:** 
-Busca pacientes validados en MPI con errores de charset en nombre y/o apellido, y posteriormente los busca en la base de datos de [SISA](https://sisa.msal.gov.ar/sisa/) (sistema integrado de información sanitaria argentina). Si el paciente de MPI encuentra coincidencia con un paciente de SISA, se sobreescribe el nombre y apellido del primero con los datos del último. Caso contrario, se guarda el paciente MPI como temporal.
+Busca pacientes validados en MPI con errores de charset en nombre y/o apellido, y posteriormente los busca en la base de datos de [SISA](https://sisa.msal.gov.ar/sisa/) como fuente auténtica. Si el paciente de MPI encuentra coincidencia con un paciente de SISA, se sobreescribe el nombre y apellido del primero con los datos del último. Caso contrario, se guarda el paciente MPI como temporal.
 
 
 ## roboSenderJob:
@@ -16,7 +16,7 @@ Busca pacientes validados en MPI con errores de charset en nombre y/o apellido, 
 ## mpiCorrectorJob:
 **Periodicidad:** Cada 30'
 
-**Acción:** Corrige nombre y apellido de los pacientes reportados con errores durante el escaneo del código QR del dni. Dichos pacientes se buscan en la base de datos de [SISA](https://sisa.msal.gov.ar/sisa/) (sistema integrado de información sanitaria argentina). Si el paciente encuentra coincidencia con un paciente de SISA, se sobreescribe el nombre y apellido del primero con los datos del último.
+**Acción:** Corrige nombre y apellido de los pacientes reportados con errores durante el escaneo del código QR del dni. Dichos pacientes se buscan en la base de datos de [SISA](https://sisa.msal.gov.ar/sisa/) como fuente auténtica. Si el paciente encuentra coincidencia con un paciente de SISA, se sobreescribe el nombre y apellido del primero con los datos del último.
 
 
 ## mpiUpdaterJob
