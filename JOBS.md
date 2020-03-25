@@ -3,11 +3,8 @@
 ## chequearRegexJob:
 **Periodicidad:** Cada hora, 20' 30'' (deshabilitado)
 
-**Acción:** Corrije los errores con SISA, y si no puede los deja como temporales en la bd de temporales.
-
-
-
-
+**Acción:** 
+Busca pacientes validados en MPI con errores de charset en nombre y/o apellido, y posteriormente los busca en la base de datos de [SISA](https://sisa.msal.gov.ar/sisa/) (sistema integrado de información sanitaria argentina). Si el paciente de MPI encuentra coincidencia con un paciente de SISA, se sobreescribe el nombre y apellido del primero con los datos del último. Caso contrario, se guarda el paciente MPI como temporal.
 
 
 ## roboSenderJob:
@@ -19,7 +16,7 @@
 ## mpiCorrectorJob:
 **Periodicidad:** Cada 30'
 
-**Acción:** Corrije nombre y apellido de los pacientes reportados con errores durante el escaneo del código QR del dn.
+**Acción:** Corrige nombre y apellido de los pacientes reportados con errores durante el escaneo del código QR del dn.
 
 
 ## mpiUpdaterJob
@@ -38,13 +35,13 @@
 **Periodicidad:** Todos los días a las 22:00 hs.
 
 **Acción:** Actualiza las cantidades de turnos restantes de la agenda antes de su fecha de inicio
- ctualiza los estados de las agendas que se ejecutaron el día anterior a Pendiente Asistencia, Pendiente Auditoría según corresponda. se ejecuta una vez al día por el scheduler.
+ actualiza los estados de las agendas que se ejecutaron el día anterior a Pendiente Asistencia, Pendiente Auditoria según corresponda. se ejecuta una vez al día por el scheduler.
 
 
 ## actualizarTurnosDelDiaJob
 **Periodicidad:** Todos los días a las 00:30 hs.
 
-**Acción:** Llegado el día de ejecucion de la agenda, los turnos restantesProgramados pasan a restantesDelDia.
+**Acción:** Llegado el día de ejecución de la agenda, los turnos restantesProgramados pasan a restantesDelDia.
 
 
 ## pecasConsolidadoJob
@@ -68,11 +65,11 @@
 ## actualizarTurnosMobile
 **Periodicidad:** Todos los días a las 12:00 a.m.
 
-**Acción:** El dia anterior a la ejecución de la agenda (a las 12 del mediodía), los turnos restantes mobile se setean a 0.
+**Acción:** El día anterior a la ejecución de la agenda (a las 12 del mediodía), los turnos restantes mobile se setean a 0.
 
 
 ## fueraDeAgendaJob
-**Periodicidad:** Todos los dias, Cada hora entra 1:00 y 19:00hs.
+**Periodicidad:** Todos los días, Cada hora entra 1:00 y 19:00hs.
 
 **Acción:** Actualiza la tabla fuera_de_agenda de la BD Andes.
 
