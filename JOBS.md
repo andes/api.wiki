@@ -35,7 +35,7 @@ Busca pacientes validados en MPI con errores de charset en nombre y/o apellido, 
 **Periodicidad:** Todos los días a las 22:00 hs.
 
 **Acción:** Actualiza las cantidades de turnos restantes de la agenda antes de su fecha de inicio
- actualiza los estados de las agendas que se ejecutaron el día anterior a Pendiente Asistencia, Pendiente Auditoria según corresponda. se ejecuta una vez al día por el scheduler.
+ actualiza los estados de las agendas que se ejecutaron el día anterior a Pendiente Asistencia, Pendiente Auditoria según corresponda.
 
 
 ## actualizarTurnosDelDiaJob
@@ -53,7 +53,7 @@ Busca pacientes validados en MPI con errores de charset en nombre y/o apellido, 
 ## verificaMatriculasGrado
 **Periodicidad:** Todos los días a las 5:00 a.m.
 
-**Acción:** Función que controla los vencimientos de la matriculas y de ser necesario envia sms y email avisando al profesional.
+**Acción:** Función que controla los vencimientos de la matriculas y de ser necesario envía sms y email avisando al profesional.
 
 
 ## censoMensualJob
