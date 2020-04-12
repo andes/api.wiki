@@ -108,30 +108,12 @@ db.getCollection('prestaciones').aggregate([
             }
         }
     },
-    {
-        "$addFields": {
-            "direccion": {
-                "$arrayElemAt": [
-                    "$paciente.direccion",
-                    0
-                ]
-            }
-        }
-    },
-    {
+     {
         "$lookup": {
             "from": "paciente",
             "localField": "paciente.id",
             "foreignField": "_id",
             "as": "pacienteCompleto"
-        }
-    },
-    {
-        "$lookup": {
-            "from": "localidad",
-            "localField": "direccion.ubicacion.localidad._id",
-            "foreignField": "_id",
-            "as": "localidad"
         }
     },
     {
@@ -146,7 +128,29 @@ db.getCollection('prestaciones').aggregate([
                     },
                     "$paciente"
                 ]
-            },
+            }
+        }
+    },
+    {
+        "$addFields": {
+            "direccion": {
+                "$arrayElemAt": [
+                    "$paciente.direccion",
+                    0
+                ]
+            }
+        }
+    },
+    {
+        "$lookup": {
+            "from": "localidad",
+            "localField": "direccion.ubicacion.localidad._id",
+            "foreignField": "_id",
+            "as": "localidad"
+        }
+    },
+    {
+        "$addFields": {
             "localidad": {
                 "$arrayElemAt": [
                     "$localidad",
