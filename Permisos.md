@@ -24,3 +24,27 @@ const pipeline = [
 ];
 
 ```
+
+# Agregar HUDS
+
+```
+var users = db.getCollection('authUsers').find({ 'organizaciones.permisos': /rup:tipoPrestacion:/ }).toArray();
+var profesionales = db.getCollection('profesional').find({ 'documento': { $in: users.map(u => String(u.usuario)) } } ).toArray();
+users = users.filter(u => profesionales.find(p => p.documento === String(u.usuario) ))
+
+var save = false;
+users.forEach( u => {
+    u.organizaciones.forEach(o => {
+       if (o.permisos.filter( p => p.contains('rup:tipoPrestacion:')).length
+          && o.permisos.indexOf('huds:visualizacionHuds') < 0)  {
+                o.permisos.push('huds:visualizacionHuds');
+                save = true;
+       }         
+    });
+    
+    if (save) {
+        db.getCollection('authUsers').update({ "_id":u._id }, u, { upsert:true });
+    }
+    save = false;
+});
+```
