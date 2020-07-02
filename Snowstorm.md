@@ -1,6 +1,8 @@
-# Importar Extensiones a SnowStorm
+# Nuevo Release ANDES Neuquen
 
-## Extension Neuquen
+>
+>  **ATENCION:** Ya no es necesario agregar el odontograma
+>
 
 ### [Crear CodeSystem](http://localhost:8080/swagger-ui.html#!/Code_Systems/createCodeSystemUsingPOST)
 
@@ -8,14 +10,14 @@ Crear un code systems nuevo, remplazando la fecha por la correspondiente
 
 ```json
 {
-  "branchPath": "MAIN/SNOMEDCT-ES/NEUQUEN-2020-02-07",
+  "branchPath": "MAIN/ODONTO/NEUQUEN-2020-02-07",
   "shortName": "NEUQUEN-2020-02-07"
 }
 ```
 
 ```
 curl -X POST --header 'Content-Type: application/json' --header 'Accept: application/json' -d '{
-  "branchPath": "MAIN/SNOMEDCT-ES/NEUQUEN-2020-02-07",
+  "branchPath": "MAIN/ODONTO/NEUQUEN-2020-02-07",
 "shortName": "NEUQUEN-2020-02-07"
  
 }' 'http://localhost:8080/codesystems'
@@ -26,16 +28,16 @@ curl -X POST --header 'Content-Type: application/json' --header 'Accept: applica
 
 ```json
 {
-  "branchPath": "MAIN/SNOMEDCT-ES/NEUQUEN-2020-02-07",
-  "createCodeSystemVersion": true,
+  "branchPath": "MAIN/ODONTO/NEUQUEN-2020-02-07",
+  "createCodeSystemVersion": false,
   "type": "SNAPSHOT"
 }
 ```
 
 ```
 curl -X POST --header 'Content-Type: application/json' --header 'Accept: application/json' -d '{
-  "branchPath": "MAIN/SNOMEDCT-ES/NEUQUEN-2020-02-07",
-  "createCodeSystemVersion": true,
+  "branchPath": "MAIN/ODONTO/NEUQUEN-2020-02-07",
+  "createCodeSystemVersion": false,
   "type": "SNAPSHOT"
 }' 'http://localhost:8080/imports'
 ```
@@ -69,7 +71,3 @@ curl -X POST --header 'Content-Type: multipart/form-data' --header 'Accept: appl
 
 Probar el nuevo release en Test, Demo, Prod.
 
-
-## Agregar ReferenceSet
-
-No hay que crear nuevos CodeSystem, directamente crear un importe sobre la rama correspondiente. 
