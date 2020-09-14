@@ -28,12 +28,6 @@ db.getCollection("profe").createIndex({
     "version": 1
 }, {background: true})
 
-db.getCollection("profe").createIndex({
-    "dni": 1,
-    "version": 1
-}, {background: true})
-
-
 db.getCollection("profesionalMeta").createIndex({
     "tipoPrestacion.conceptId": 1,
     "organizacion.id": 1,
