@@ -1,3 +1,4 @@
+#### Índices creados
 db.getCollection("agenda").createIndex({
     "organizacion._id" : 1,
     "tipoPrestaciones.conceptId" : 1,
@@ -66,7 +67,7 @@ db.getCollection("pacienteApp").createIndex({
 }, {background: true});
 
 
-Eliminados
+#### Índices eliminados
 createdAt_1_estados.0.tipo_1_solicitud.organizacion.id_1_solicitud.tipoPrestacionOrigen.id_1
 paciente.obraSocial.codigoPuco_1
 solicitud.historial.profesional.domicilios.geoReferencia_2d
