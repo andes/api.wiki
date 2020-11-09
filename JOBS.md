@@ -25,6 +25,16 @@ Busca pacientes validados en MPI con errores de charset en nombre y/o apellido, 
 **Acción:** Inserta pacientes validados en MPI y los borra de ANDES
 
 
+## importarNacimientosJobs
+**Periodicidad:** 
+
+**Acciones:** 
+1.  Obtiene los datos de todos los bebés nacidos en la fecha actual de la Dirección Provincial de Registro Civil y Capacidad de las Personas y se los carga en Andes.
+ 
+2. Se actualizan y validan, con Fuentes Auténticas, los datos de aquellos pacientes ya importados en la estapa anterior (1).
+
+
+
 ## farmaciasJob
 **Periodicidad:** Todos los días a las 03:00 a.m.
 
