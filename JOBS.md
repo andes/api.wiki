@@ -26,7 +26,7 @@ Busca pacientes validados en MPI con errores de charset en nombre y/o apellido, 
 
 
 ## importarNacimientosJobs
-**Periodicidad:** todos los días
+**Periodicidad:** Todos los días.
 
 **Acciones:** 
 1.  Obtiene los datos de todos los bebés nacidos en la fecha actual de la Dirección Provincial de Registro Civil y Capacidad de las Personas y se los carga en Andes.
