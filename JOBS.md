@@ -4,7 +4,7 @@
 **Periodicidad:** Cada hora, 20' 30'' (deshabilitado)
 
 **Acción:** 
-Busca pacientes validados en MPI con errores de charset en nombre y/o apellido, y posteriormente los busca en la base de datos de [SISA](https://sisa.msal.gov.ar/sisa/) como fuente auténtica. Si el paciente de MPI encuentra coincidencia con un paciente de SISA, se sobreescribe el nombre y apellido del primero con los datos del último. Caso contrario, se guarda el paciente MPI como temporal.
+Busca pacientes en MPI con errores de charset en nombre y/o apellido, y posteriormente los busca en la base de datos de [SISA](https://sisa.msal.gov.ar/sisa/) como fuente auténtica. Si el paciente de MPI encuentra coincidencia con un paciente de SISA, se sobreescribe el nombre y apellido del primero con los datos del último. Caso contrario, se guarda el paciente MPI como temporal.
 
 
 ## roboSenderJob:
