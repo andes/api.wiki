@@ -1,12 +1,12 @@
 Los servicios son configurables por base de datos.
 
 # Tipos:
-HTTP Request `type: http-client`
-Mongo Query 
-Dato estático `type: static-client`
-Dato dinámico `type: dynamic-client`
-Envio email `type: email-cleint`
-Función Javascript 
+* HTTP Request `type: http-client`
+* Mongo Query 
+* Dato estático `type: static-client`
+* Dato dinámico `type: dynamic-client`
+* Envio email `type: email-cleint`
+* Función Javascript 
 
 ## http-client
 ### Ejemplo con Push Notifications
