@@ -17,12 +17,12 @@ Los servicios son configurables por base de datos.
 * Se configura el nivel del log
 
 2. configuration (documento mongo)
-* url: la dirección externa del servicio
-* headers: los headers que espera el servicio
-* method: el método de request
-* body: los datos a enviar (en caso de que sea POST, PUT, PATCH)
-* form (bool): determina si los datos se envían como un form HTML
-* json (bool): determina si los datos se envían como JSON
+* **url** (string): la dirección externa del servicio
+* **headers** (object): los headers que espera el servicio
+* **method** (string): el método de request
+* **body** (object): los datos a enviar (en caso de que sea POST, PUT, PATCH)
+* **form** (bool): determina si los datos se envían como un form HTML
+* **json** (bool): determina si los datos se envían como JSON
 
 ```javascript
 // collection: andes-services
@@ -85,10 +85,10 @@ const body = {
     time_to_live: 0, // reemplazo 6
 };
 
-// Enviar push con http-client y recibir la respuesta (sincrónico)
+// Ejemplo 1: Enviar push con http-client y recibir la respuesta (sincrónico)
 const respuesta = await services.get('push-notifications-default').exec(body);
 
-// Enviar push con http-client e ignorar la respuesta (asincrónico)
+// Ejemplo 2: Enviar push con http-client e ignorar la respuesta (asincrónico)
 services.get('push-notifications-default').exec(body);
 
 ```
