@@ -5,7 +5,7 @@ Los servicios son configurables por base de datos.
 * Mongo Query 
 * Dato estático `type: static-client`
 * Dato dinámico `type: dynamic-client`
-* Envio email `type: email-cleint`
+* Envio email `type: email-client`
 * Función Javascript 
 
 ## http-client
