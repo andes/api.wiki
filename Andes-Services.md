@@ -11,12 +11,12 @@ Los servicios son configurables por base de datos.
 ## http-client
 ### Ejemplo con Push Notifications
 
-1. generales
+1. generales (documento mongo)
 * Se configura el nombre (se usa para llamarlo)
 * Se configura el tipo (determina qué función va usar @andes/services)
 * Se configura el nivel del log
 
-2. configuration
+2. configuration (documento mongo)
 * url: la dirección externa del servicio
 * headers: los headers que espera el servicio
 * method: el método de request
@@ -26,6 +26,7 @@ Los servicios son configurables por base de datos.
 
 ```javascript
 // collection: andes-services
+// mongo document
 {
 	"name" : "push-notifications-default",
 	"type" : "http-client",
@@ -62,7 +63,7 @@ Los servicios son configurables por base de datos.
 
 ### Ejemplo de envío
 ```typescript
-
+// .ts
 // Datos de la notificación push que ve el usuario
 const notificacion = {
      title: 'Aviso de suspensión de turno',
