@@ -6,7 +6,7 @@ Los servicios son configurables por base de datos.
 * Dato estático `type: static-client`
 * Dato dinámico `type: dynamic-client`
 * Envio email `type: email-client`
-* Función Javascript 
+* Función JavaScript 
 
 ## http-client
 ### Ejemplo con Push Notifications
@@ -14,7 +14,7 @@ Los servicios son configurables por base de datos.
 1. generales (documento mongo)
 * **name** (string): configura el nombre (se usa para llamarlo)
 * **type** (string): configura el tipo (determina qué función va usar @andes/services)
-* **logging** (object): nivel del log
+* **logging** (object): nivel del log 
 
 2. configuration (documento mongo)
 * **url** (string): la dirección externa del servicio
@@ -58,6 +58,7 @@ Los servicios son configurables por base de datos.
 	},
 	"logging" : {
 		"error" : true
+                "info" : false
 	}
 }
 ```
