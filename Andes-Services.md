@@ -42,8 +42,8 @@ Los servicios son configurables por base de datos.
 			"notification" : {
 				"title" : "$.title", // reemplazo 1
 				"body" : "$.body", // reemplazo 2
-				"sound" : "default",
-				"icon" : "fcm_push_icon"
+				"sound" : "default", // dato estático
+				"icon" : "fcm_push_icon" // dato estático
 			},
 			"data" : {
 				"extraData" : "$.extraData" // reemplazo 3
