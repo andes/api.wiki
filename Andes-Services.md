@@ -12,9 +12,9 @@ Los servicios son configurables por base de datos.
 ### Ejemplo con Push Notifications
 
 1. generales (documento mongo)
-* Se configura el nombre (se usa para llamarlo)
-* Se configura el tipo (determina qué función va usar @andes/services)
-* Se configura el nivel del log
+* **name** (string): configura el nombre (se usa para llamarlo)
+* **type** (string): configura el tipo (determina qué función va usar @andes/services)
+* **logging** (object): nivel del log
 
 2. configuration (documento mongo)
 * **url** (string): la dirección externa del servicio
