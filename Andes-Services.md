@@ -23,6 +23,7 @@ Los servicios son configurables por base de datos.
 * **body** (object): los datos a enviar (en caso de que sea POST, PUT, PATCH)
 * **form** (bool): determina si los datos se envían como un form HTML
 * **json** (bool): determina si los datos se envían como JSON
+* **cache** (bool): determina si se cachea
 
 ```javascript
 // collection: andes-services
