@@ -16,7 +16,7 @@ Los servicios son configurables por base de datos.
 * **type** (string): configura el tipo (determina qué función va usar @andes/services)
 * **logging** (object): nivel del log 
 
-2. configuration 
+2. nodo `configuration` 
 * **url** (string): la dirección externa del servicio
 * **headers** (object): los headers que espera el servicio
 * **method** (string): el método de request
