@@ -9,14 +9,14 @@ Los servicios son configurables por base de datos.
 * Función JavaScript 
 
 ## http-client
-### Ejemplo con Push Notifications
+### Ejemplo con Push Notifications (todas en el documento mongo)
 
-1. generales (documento mongo)
+1. configuraciones generales
 * **name** (string): configura el nombre (se usa para llamarlo)
 * **type** (string): configura el tipo (determina qué función va usar @andes/services)
 * **logging** (object): nivel del log 
 
-2. configuration (documento mongo)
+2. configuration 
 * **url** (string): la dirección externa del servicio
 * **headers** (object): los headers que espera el servicio
 * **method** (string): el método de request
