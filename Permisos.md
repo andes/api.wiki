@@ -48,3 +48,18 @@ users.forEach( u => {
     save = false;
 });
 ```
+# Agregar permisos de usuarios
+
+Agregar permisos a varios usuarios por base de datos.
+
+```javascript
+const dnis= [...] // Array de dnis de usuarios a actualizar;
+const permisos= [...]// Array de dnis de permisos a agregar;
+const idOrganizacion= //id de organizacion a actualizar;
+
+db.authUsers.updateMany(
+{"documento":{"$in":dnis}},
+{"$push":{"organizaciones.$[elem].permisos":{"$each":permisos}}},
+{"arrayFilters":[{"elem._id":idOrganizacion}]})
+
+```
