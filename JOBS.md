@@ -83,3 +83,8 @@ Busca pacientes en MPI con errores de charset en nombre y/o apellido, y posterio
 
 **Acción:** Busca prestaciones del día de ayer en la base de Andes, y actualiza los registros vinculados a dichas prestaciones en la tabla de 'fuera de agenda' de PECAS (tablero de control de salud).
 
+## perinatalFechaFinEmbarazo
+**Periodicidad:** Todos los días
+
+**Acción:** el objetivo es solo actualizar ciertos datos de aquellos embarazos que aún no finalizaron.
+ Trae cada paciente de sip-plus y actualiza los datos nuevos que se hayan registrado, como la fecha del próximo control, fecha del ultimo control y fecha fin del embarazo.
